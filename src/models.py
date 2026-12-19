@@ -16,6 +16,7 @@ NORM_KINDS = {
     "mix_fixed": "control (a): fixed equal weights 1/3 each",
     "powerf": "control (b): odd single-curve family sign(u)erf((|u|+eps)^p)",
     "mix2": "control (c): 2-curve per-layer mixture erf + softsign (1 logit)",
+    "mix2_fixed": "control (c0): frozen 2-curve equal weights 0.5 erf + 0.5 softsign",
     "mix_shared": "control (e): mixture with phi shared across layers",
 }
 
@@ -42,6 +43,8 @@ def make_norm_layer(kind: str, alpha0: float = 0.5):
         return functools.partial(PowerErfNorm, alpha0=alpha0)
     if kind == "mix2":
         return functools.partial(MixtureNorm, curves=("erf", "softsign"), alpha0=alpha0, anchor_last=True)
+    if kind == "mix2_fixed":
+        return functools.partial(MixtureNorm, curves=("erf", "softsign"), alpha0=alpha0, learn_weights=False, anchor_last=True)
     if kind == "mix_shared":
         import torch
         shared = nn.Parameter(torch.zeros(len(CURVES)))
