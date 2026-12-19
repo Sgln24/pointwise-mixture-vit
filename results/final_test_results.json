@@ -1,0 +1,431 @@
+{
+  "timestamp": "2026-12-19T07:23:19",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4",
+  "methods": {
+    "ln": {
+      "lr": 0.0005,
+      "alpha0": 0.5,
+      "seeds": [
+        {
+          "seed": 0,
+          "run_name": "ln_d6_lr0.0005_a0.5_s0",
+          "val_acc": 0.5536,
+          "val_loss": 2.8156909118652345,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5585,
+          "test_loss": 2.762676769828796,
+          "eval_mode_train_loss": 0.002211221162146992,
+          "eval_mode_train_acc": 0.9996,
+          "total_params": 2710948,
+          "trainable_params": 2710948
+        },
+        {
+          "seed": 1,
+          "run_name": "ln_d6_lr0.0005_a0.5_s1",
+          "val_acc": 0.5568,
+          "val_loss": 2.7055822631835937,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5602,
+          "test_loss": 2.7111321813583373,
+          "eval_mode_train_loss": 0.001713258037964503,
+          "eval_mode_train_acc": 0.9997333333333334,
+          "total_params": 2710948,
+          "trainable_params": 2710948
+        },
+        {
+          "seed": 2,
+          "run_name": "ln_d6_lr0.0005_a0.5_s2",
+          "val_acc": 0.5562,
+          "val_loss": 2.7601991455078125,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5634,
+          "test_loss": 2.704781554031372,
+          "eval_mode_train_loss": 0.0018399974677297804,
+          "eval_mode_train_acc": 0.9997333333333334,
+          "total_params": 2710948,
+          "trainable_params": 2710948
+        }
+      ],
+      "val_mean": 55.553333333333335,
+      "val_sd": 0.17009801096230612,
+      "test_mean": 56.07,
+      "test_sd": 0.24879710609249547,
+      "test_loss_mean": 2.726196835072835,
+      "eval_tl_mean": 0.0019214922226137585,
+      "total_params": 2710948,
+      "trainable_params": 2710948
+    },
+    "dyt": {
+      "lr": 0.001,
+      "alpha0": 1.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "run_name": "dyt_d6_lr0.001_a1_s0",
+          "val_acc": 0.496,
+          "val_loss": 3.061071533203125,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5055,
+          "test_loss": 3.0237948959350587,
+          "eval_mode_train_loss": 0.0029714796000056796,
+          "eval_mode_train_acc": 0.9997333333333334,
+          "total_params": 2710974,
+          "trainable_params": 2710961
+        },
+        {
+          "seed": 1,
+          "run_name": "dyt_d6_lr0.001_a1_s1",
+          "val_acc": 0.5024,
+          "val_loss": 3.0276944396972656,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5008,
+          "test_loss": 2.9852199436187745,
+          "eval_mode_train_loss": 0.0030945872008800506,
+          "eval_mode_train_acc": 0.9996,
+          "total_params": 2710974,
+          "trainable_params": 2710961
+        },
+        {
+          "seed": 2,
+          "run_name": "dyt_d6_lr0.001_a1_s2",
+          "val_acc": 0.5034,
+          "val_loss": 3.0563430786132812,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5017,
+          "test_loss": 3.040574189758301,
+          "eval_mode_train_loss": 0.0032092212041219077,
+          "eval_mode_train_acc": 0.9996444444444444,
+          "total_params": 2710974,
+          "trainable_params": 2710961
+        }
+      ],
+      "val_mean": 50.06,
+      "val_sd": 0.4014971979976914,
+      "test_mean": 50.26666666666667,
+      "test_sd": 0.24946609656089813,
+      "test_loss_mean": 3.016529676437378,
+      "eval_tl_mean": 0.0030917626683358793,
+      "total_params": 2710974,
+      "trainable_params": 2710961
+    },
+    "derf": {
+      "lr": 0.001,
+      "alpha0": 1.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "run_name": "derf_d6_lr0.001_a1_s0",
+          "val_acc": 0.5036,
+          "val_loss": 3.037935485839844,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5094,
+          "test_loss": 2.9726645042419433,
+          "eval_mode_train_loss": 0.002794421365857124,
+          "eval_mode_train_acc": 0.9996444444444444,
+          "total_params": 2710974,
+          "trainable_params": 2710974
+        },
+        {
+          "seed": 1,
+          "run_name": "derf_d6_lr0.001_a1_s1",
+          "val_acc": 0.5096,
+          "val_loss": 3.021319177246094,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5075,
+          "test_loss": 2.964431684875488,
+          "eval_mode_train_loss": 0.0027621996919314066,
+          "eval_mode_train_acc": 0.9997555555555555,
+          "total_params": 2710974,
+          "trainable_params": 2710974
+        },
+        {
+          "seed": 2,
+          "run_name": "derf_d6_lr0.001_a1_s2",
+          "val_acc": 0.51,
+          "val_loss": 2.9868397216796874,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.513,
+          "test_loss": 2.9613497982025145,
+          "eval_mode_train_loss": 0.0027901291569073995,
+          "eval_mode_train_acc": 0.9996888888888888,
+          "total_params": 2710974,
+          "trainable_params": 2710974
+        }
+      ],
+      "val_mean": 50.77333333333334,
+      "val_sd": 0.35851545759329834,
+      "test_mean": 50.99666666666667,
+      "test_sd": 0.27934447074058316,
+      "test_loss_mean": 2.966148662439982,
+      "eval_tl_mean": 0.0027822500715653097,
+      "total_params": 2710974,
+      "trainable_params": 2710974
+    },
+    "softsign": {
+      "lr": 0.002,
+      "alpha0": 0.5,
+      "seeds": [
+        {
+          "seed": 0,
+          "run_name": "softsign_d6_lr0.002_a0.5_s0",
+          "val_acc": 0.4924,
+          "val_loss": 3.016383605957031,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.4891,
+          "test_loss": 2.9987075790405275,
+          "eval_mode_train_loss": 0.005797170903947618,
+          "eval_mode_train_acc": 0.9995555555555555,
+          "total_params": 2710974,
+          "trainable_params": 2710974
+        },
+        {
+          "seed": 1,
+          "run_name": "softsign_d6_lr0.002_a0.5_s1",
+          "val_acc": 0.4924,
+          "val_loss": 3.0471408203125,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.4966,
+          "test_loss": 2.9886867164611814,
+          "eval_mode_train_loss": 0.005293463182449341,
+          "eval_mode_train_acc": 0.9993777777777778,
+          "total_params": 2710974,
+          "trainable_params": 2710974
+        },
+        {
+          "seed": 2,
+          "run_name": "softsign_d6_lr0.002_a0.5_s2",
+          "val_acc": 0.5056,
+          "val_loss": 2.8282309631347657,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5091,
+          "test_loss": 2.807840498352051,
+          "eval_mode_train_loss": 0.010438824658923679,
+          "eval_mode_train_acc": 0.9993111111111111,
+          "total_params": 2710974,
+          "trainable_params": 2710974
+        }
+      ],
+      "val_mean": 49.68000000000001,
+      "val_sd": 0.7621023553303061,
+      "test_mean": 49.82666666666666,
+      "test_sd": 1.0103629710818451,
+      "test_loss_mean": 2.931744931284586,
+      "eval_tl_mean": 0.007176486248440213,
+      "total_params": 2710974,
+      "trainable_params": 2710974
+    },
+    "mix_fixed": {
+      "lr": 0.001,
+      "alpha0": 1.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "run_name": "mix_fixed_d6_lr0.001_a1_s0",
+          "val_acc": 0.4962,
+          "val_loss": 3.0574118591308594,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.4966,
+          "test_loss": 3.0040565132141115,
+          "eval_mode_train_loss": 0.0036575772596730127,
+          "eval_mode_train_acc": 0.9996222222222222,
+          "total_params": 2711013,
+          "trainable_params": 2710974
+        },
+        {
+          "seed": 1,
+          "run_name": "mix_fixed_d6_lr0.001_a1_s1",
+          "val_acc": 0.495,
+          "val_loss": 3.0494715942382813,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5049,
+          "test_loss": 2.9948555755615236,
+          "eval_mode_train_loss": 0.004177297468980153,
+          "eval_mode_train_acc": 0.9995555555555555,
+          "total_params": 2711013,
+          "trainable_params": 2710974
+        },
+        {
+          "seed": 2,
+          "run_name": "mix_fixed_d6_lr0.001_a1_s2",
+          "val_acc": 0.498,
+          "val_loss": 3.0430541625976564,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.4941,
+          "test_loss": 3.0391408569335936,
+          "eval_mode_train_loss": 0.003883935663435194,
+          "eval_mode_train_acc": 0.9996444444444444,
+          "total_params": 2711013,
+          "trainable_params": 2710974
+        }
+      ],
+      "val_mean": 49.64000000000001,
+      "val_sd": 0.15099668870541366,
+      "test_mean": 49.85333333333333,
+      "test_sd": 0.5653612414495149,
+      "test_loss_mean": 3.0126843152364096,
+      "eval_tl_mean": 0.00390627013069612,
+      "total_params": 2711013,
+      "trainable_params": 2710974
+    },
+    "powerf": {
+      "lr": 0.001,
+      "alpha0": 1.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "run_name": "powerf_d6_lr0.001_a1_s0",
+          "val_acc": 0.5034,
+          "val_loss": 3.001010485839844,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5093,
+          "test_loss": 2.9711209159851073,
+          "eval_mode_train_loss": 0.002898213892512851,
+          "eval_mode_train_acc": 0.9996888888888888,
+          "total_params": 2710987,
+          "trainable_params": 2710987
+        },
+        {
+          "seed": 1,
+          "run_name": "powerf_d6_lr0.001_a1_s1",
+          "val_acc": 0.5008,
+          "val_loss": 3.0620279052734376,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.499,
+          "test_loss": 2.9892901916503907,
+          "eval_mode_train_loss": 0.0028315957771407234,
+          "eval_mode_train_acc": 0.9996222222222222,
+          "total_params": 2710987,
+          "trainable_params": 2710987
+        },
+        {
+          "seed": 2,
+          "run_name": "powerf_d6_lr0.001_a1_s2",
+          "val_acc": 0.5024,
+          "val_loss": 3.012736004638672,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5049,
+          "test_loss": 2.9861443214416505,
+          "eval_mode_train_loss": 0.0031383717629644607,
+          "eval_mode_train_acc": 0.9996666666666667,
+          "total_params": 2710987,
+          "trainable_params": 2710987
+        }
+      ],
+      "val_mean": 50.22,
+      "val_sd": 0.13114877048603504,
+      "test_mean": 50.44,
+      "test_sd": 0.5168171823769028,
+      "test_loss_mean": 2.9821851430257156,
+      "eval_tl_mean": 0.002956060477539345,
+      "total_params": 2710987,
+      "trainable_params": 2710987
+    },
+    "mix2": {
+      "lr": 0.001,
+      "alpha0": 1.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "run_name": "mix2_d6_lr0.001_a1_s0",
+          "val_acc": 0.4928,
+          "val_loss": 3.070135168457031,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5012,
+          "test_loss": 3.0518017959594728,
+          "eval_mode_train_loss": 0.0034221395512421928,
+          "eval_mode_train_acc": 0.9996444444444444,
+          "total_params": 2710987,
+          "trainable_params": 2710987
+        },
+        {
+          "seed": 1,
+          "run_name": "mix2_d6_lr0.001_a1_s1",
+          "val_acc": 0.5058,
+          "val_loss": 3.0147900512695314,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5097,
+          "test_loss": 2.9761705402374266,
+          "eval_mode_train_loss": 0.0037408842384815217,
+          "eval_mode_train_acc": 0.9996666666666667,
+          "total_params": 2710987,
+          "trainable_params": 2710987
+        },
+        {
+          "seed": 2,
+          "run_name": "mix2_d6_lr0.001_a1_s2",
+          "val_acc": 0.5024,
+          "val_loss": 3.023466552734375,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.4989,
+          "test_loss": 3.0285111095428467,
+          "eval_mode_train_loss": 0.003750914044512643,
+          "eval_mode_train_acc": 0.9995333333333334,
+          "total_params": 2710987,
+          "trainable_params": 2710987
+        }
+      ],
+      "val_mean": 50.03333333333334,
+      "val_sd": 0.6741908730718137,
+      "test_mean": 50.326666666666675,
+      "test_sd": 0.5688878038184132,
+      "test_loss_mean": 3.0188278152465826,
+      "eval_tl_mean": 0.0036379792780787856,
+      "total_params": 2710987,
+      "trainable_params": 2710987
+    },
+    "mix": {
+      "lr": 0.001,
+      "alpha0": 1.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "run_name": "mix_d6_lr0.001_a1_s0",
+          "val_acc": 0.5098,
+          "val_loss": 3.008476123046875,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5068,
+          "test_loss": 2.9744354627609253,
+          "eval_mode_train_loss": 0.003242858678764767,
+          "eval_mode_train_acc": 0.9995555555555555,
+          "total_params": 2711013,
+          "trainable_params": 2711013
+        },
+        {
+          "seed": 1,
+          "run_name": "mix_d6_lr0.001_a1_s1",
+          "val_acc": 0.5092,
+          "val_loss": 2.9988138244628906,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.5122,
+          "test_loss": 2.971767240905762,
+          "eval_mode_train_loss": 0.0033738604101869797,
+          "eval_mode_train_acc": 0.9996222222222222,
+          "total_params": 2711013,
+          "trainable_params": 2711013
+        },
+        {
+          "seed": 2,
+          "run_name": "mix_d6_lr0.001_a1_s2",
+          "val_acc": 0.5018,
+          "val_loss": 3.017387634277344,
+          "val_diff_vs_log": 0.0,
+          "test_acc": 0.4921,
+          "test_loss": 3.0717276865005494,
+          "eval_mode_train_loss": 0.0034106096883614856,
+          "eval_mode_train_acc": 0.9996444444444444,
+          "total_params": 2711013,
+          "trainable_params": 2711013
+        }
+      ],
+      "val_mean": 50.693333333333335,
+      "val_sd": 0.4455707949735205,
+      "test_mean": 50.370000000000005,
+      "test_sd": 1.0402403568406668,
+      "test_loss_mean": 3.0059767967224125,
+      "eval_tl_mean": 0.0033424429257710776,
+      "total_params": 2711013,
+      "trainable_params": 2711013
+    }
+  }
+}
