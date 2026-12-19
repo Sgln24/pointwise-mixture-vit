@@ -6,3 +6,8 @@ checkpoints/
 *.pt
 .ipynb_checkpoints/
 .venv/
+
+# Ignore heavy datasets and checkpoints
+*.pth
+*.ckpt
+*.tar.gz
